@@ -1,0 +1,54 @@
+@import "./wf.css";
+
+/* Pit Assistant v2 – reduced dark system. One accent, one meaning: green = human decides / next action. */
+:root {
+  --bg: #0a0a0a;
+  --surface: #141414;
+  --line: #262626;
+  --text: #ededed;
+  --text-2: #8a8a8a;
+  --text-3: #5c5c5c;
+  --primary: #52ae32;
+  --on-primary: #0a0a0a;
+}
+
+.slidev-layout {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter Tight', system-ui, sans-serif;
+  font-weight: 300;
+  padding: 56px 72px;
+  -webkit-font-smoothing: antialiased;
+}
+
+.slidev-layout h1 {
+  font-weight: 200;
+  font-size: 48px;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  margin: 0;
+}
+.slidev-layout h1 b, .slidev-layout h1 strong { font-weight: 400; }
+.slidev-layout p { margin: 0; }
+
+.lead { font-size: 20px; font-weight: 300; line-height: 1.5; color: var(--text-2); max-width: 600px; margin-top: 24px !important; }
+.green { color: var(--primary); }
+.dim { color: var(--text-2); }
+.faint { color: var(--text-3); }
+
+/* calm list with hairlines */
+.rows { margin-top: 40px; border-top: 1px solid var(--line); }
+.rows > div { display: grid; grid-template-columns: 48px 1fr; padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 17px; font-weight: 300; }
+.rows > div > span:first-child { color: var(--text-3); font-weight: 400; font-size: 13px; padding-top: 3px; }
+
+.slidev-page-num { color: var(--text-3); }
+
+/* wireframe slides: tighter frame, one-line headline + legend */
+.slidev-layout.wfslide { padding: 32px 72px; }
+.slidev-layout.wfslide .slidev-layout.wfslide h2 { font-size: 26px; font-weight: 300; letter-spacing: -0.02em; margin: 0; line-height: 1.2; }
+.slidev-layout.wfslide .legend { font-size: 12.5px; color: var(--text-2); font-weight: 400; margin: 8px 0 16px !important; }
+.slidev-layout.wfslide .legend b { color: var(--primary); font-weight: 500; margin-right: 2px; }
+
+.slidev-page, .slidev-slide-content { background: var(--bg); }
+.slidev-layout p.sub { margin-top: 18px; font-size: 17px; color: var(--text-2); font-weight: 300; }
+.slidev-layout h1 + p { opacity: 1 !important; }
